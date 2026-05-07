@@ -1,0 +1,10 @@
+[07мая2026 04:03:44.735] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[07мая2026 04:03:44.741] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[07мая2026 04:03:44.741] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[07мая2026 04:03:45.771] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[07мая2026 04:03:46.144] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[07мая2026 04:03:46.146] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[07мая2026 04:03:46.160] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[07мая2026 04:03:46.160] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[07мая2026 04:03:46.161] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[07мая2026 04:03:46.161] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
